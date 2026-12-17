@@ -3,8 +3,9 @@
 Event-driven Bayesian optimal phase II designs for two-arm randomized trials
 with a time-to-event endpoint.
 
-The package implements the proportional-hazards design of Zhou et al. (2020)
-with event-triggered interim looks: analyses occur when a prespecified number
+The package implements the exponential survival model of Zhou et al. (2020)
+(a constant-hazard special case of the proportional-hazards family) with
+event-triggered interim looks: analyses occur when a prespecified number
 of events has accumulated, all patients enrolled by the corresponding calendar
 time contribute follow-up, and the futility boundary is
 `1 - lambda * (d/D)^gamma`. It supports informative inverse-gamma and Jeffreys

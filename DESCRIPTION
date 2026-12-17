@@ -19,8 +19,9 @@ Description: Provides design, simulation and analysis tools for event-driven
     or final analysis. The decision rule follows Zhou et al. (2020)
     <doi:10.1002/pst.2030>; the event-driven implementation extends their
     accrual-driven design. Unlike 'DTEBOP2', which models delayed treatment
-    effects under a piecewise exponential model, this package implements the
-    proportional hazards model with event-triggered looks.
+    effects under a piecewise exponential model, this package assumes one
+    exponential survival distribution per arm (a constant-hazard special case
+    of proportional hazards) with event-triggered looks.
 License: GPL-3
 Encoding: UTF-8
 Depends: R (>= 4.0.0)

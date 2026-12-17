@@ -22,8 +22,9 @@ implementation extends their accrual-driven design.
 ## Relation to DTEBOP2
 
 Unlike `DTEBOP2`, which models delayed treatment effects under a piecewise
-exponential model, `BOP2TTE` implements the proportional-hazards model with
-event-triggered looks. The two packages address different settings and are
+exponential model, `BOP2TTE` assumes one exponential distribution per arm (a
+constant-hazard special case of proportional hazards) with event-triggered
+looks. The two packages address different settings and are
 not replacements for each other.
 
 ## Test environments
