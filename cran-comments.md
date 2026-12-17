@@ -44,6 +44,7 @@ None. The package imports only functions from `stats`, which is part of base R.
 
 ## Other comments
 
-Spellcheck: the words "futility", "accrual", "prognostic" and "proportional-hazards"
- are technical terms used in the clinical-trial literature; they are listed in
- `inst/WORDLIST`.
+Spellcheck: technical terms used in the clinical-trial literature (e.g.
+ "accrual", "censoring", "futility", "interim"), the design/package names
+ "BOP2", "BOP2TTE", "DTEBOP2", and "Jeffreys", and the Greek-letter parameters
+ "beta", "gamma" and "lambda" are listed in `inst/WORDLIST`.
