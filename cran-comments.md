@@ -21,11 +21,16 @@ implementation extends their accrual-driven design.
 
 ## Relation to DTEBOP2
 
-Unlike `DTEBOP2`, which models delayed treatment effects under a piecewise
-exponential model, `BOP2TTE` assumes one exponential distribution per arm (a
-constant-hazard special case of proportional hazards) with event-triggered
-looks. The two packages address different settings and are
-not replacements for each other.
+The two packages differ in what triggers an interim look. `DTEBOP2` is
+subject-driven: analyses occur when a prespecified number of patients has been
+enrolled. `BOP2TTE` is event-driven: analyses occur when a prespecified number
+of events `d_k` has accumulated, and the analysis set consists of all patients
+enrolled by that calendar time. They also differ in the survival model:
+`DTEBOP2` models delayed treatment effects under a piecewise exponential
+model, whereas `BOP2TTE` assumes one exponential distribution per arm (a
+constant-hazard special case of proportional hazards). The two packages
+therefore address different monitoring strategies and are not replacements
+for each other.
 
 ## Test environments
 
