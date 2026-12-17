@@ -1,0 +1,48 @@
+## Submission type
+
+This is a **new submission** of package `BOP2TTE` (version 0.1.0).
+
+## What the package does
+
+`BOP2TTE` provides design, simulation and analysis tools for event-driven
+Bayesian optimal phase II two-arm randomized trials with a time-to-event
+endpoint (e.g. progression-free survival). Interim and final analyses are
+triggered by the accumulated total number of events `d_k`; the analysis set at
+each look consists of all patients enrolled by the corresponding calendar
+time; and the futility boundary is `1 - lambda * (d / D)^gamma`. Under an
+exponential / inverse-gamma model the posterior probability that the
+experimental median survival is shorter than the control median is evaluated
+in closed form via the beta distribution. The package supports inverse-gamma
+and Jeffreys priors, simulation of operating characteristics with common
+random numbers, grid search for optimal `lambda` and `gamma`, event-count
+determination, and interim/final analysis reporting. The decision rule
+follows Zhou et al. (2020, doi:10.1002/pst.2030); the event-driven
+implementation extends their accrual-driven design.
+
+## Relation to DTEBOP2
+
+Unlike `DTEBOP2`, which models delayed treatment effects under a piecewise
+exponential model, `BOP2TTE` implements the proportional-hazards model with
+event-triggered looks. The two packages address different settings and are
+not replacements for each other.
+
+## Test environments
+
+* Windows 11 x64, R 4.5.3, MiKTeX-pdfTeX 4.23 (local).
+* `R CMD check --as-cran --no-manual` (locale forced to `C`):
+  **0 ERROR, 0 WARNING, 2 NOTE**.
+  - NOTE "New submission" — expected for a first submission.
+  - NOTE "unable to verify current time" — the sandbox could not verify the
+    system clock; not a package issue.
+* `R CMD check` with PDF manual enabled: **Status: OK**, including
+  "checking PDF version of manual ... OK".
+
+## Downstream dependencies
+
+None. The package imports only functions from `stats`, which is part of base R.
+
+## Other comments
+
+Spellcheck: the words "futility", "accrual", "prognostic" and "proportional-hazards"
+ are technical terms used in the clinical-trial literature; they are listed in
+ `inst/WORDLIST`.

@@ -1,0 +1,28 @@
+Package: BOP2TTE
+Type: Package
+Title: Event-Driven Bayesian Optimal Phase II Two-Arm Survival Designs
+Version: 0.1.0
+Authors@R: person("Bo", "Chen", email = "chenbof@163.com", role = c("aut", "cre"))
+URL: https://github.com/DrChenBo/R_BOT2TTE
+BugReports: https://github.com/DrChenBo/R_BOT2TTE/issues
+Description: Provides design, simulation and analysis tools for event-driven
+    Bayesian optimal phase II two-arm randomized trials with a time-to-event
+    endpoint such as progression-free survival. Interim and final analyses are
+    triggered by the accumulated number of events, the analysis set consists of
+    all patients enrolled by the corresponding calendar time, and the futility
+    boundary is 1 - lambda * (d/D)^gamma. Under an exponential-inverse-gamma
+    model, the posterior probability that the experimental median survival is
+    shorter than the control median is evaluated in closed form via the beta
+    distribution. The package supports inverse-gamma and Jeffreys priors,
+    simulation of operating characteristics with common random numbers, grid
+    search for optimal lambda and gamma, event-count determination, and interim
+    or final analysis. The decision rule follows Zhou et al. (2020)
+    <doi:10.1002/pst.2030>; the event-driven implementation extends their
+    accrual-driven design. Unlike 'DTEBOP2', which models delayed treatment
+    effects under a piecewise exponential model, this package implements the
+    proportional hazards model with event-triggered looks.
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 4.0.0)
+NeedsCompilation: no
+RoxygenNote: 7.3.3

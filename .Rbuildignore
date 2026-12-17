@@ -1,0 +1,7 @@
+^CRAN-SUBMISSION$
+^cran-comments\.md$
+^\.Rproj\.user$
+^.*\.Rproj$
+^\.git$
+^\.github$
+^_cran_check$
